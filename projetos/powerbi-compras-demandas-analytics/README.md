@@ -5,7 +5,7 @@ Este projeto apresenta um conjunto de dashboards desenvolvidos em **Power BI** p
 
 O objetivo é transformar dados operacionais em indicadores executivos para acompanhamento de carteira, análise de status, processos em andamento, processos encerrados, ganhos, perdas, inconsistências cadastrais e cobertura entre bases.
 
-O projeto foi estruturado com foco em portfólio profissional, utilizando dados anonimizados/adaptados e relatórios publicados no Power BI Service.
+O projeto foi estruturado com foco em portfólio profissional, utilizando dados fictícios e relatórios publicados no Power BI Service.
 
 ---
 
@@ -20,7 +20,7 @@ O projeto foi estruturado com foco em portfólio profissional, utilizando dados 
 
 | Comparativo Compras x Demandas | Painel para análise de cobertura cadastral entre processos de Compras e a base de Demandas. | [Acessar Dashboard](https://app.powerbi.com/view?r=eyJrIjoiODc2YmYyYjAtNjA0Mi00NGY3LWE5ZTktNzE4YWEzYzUzMGUzIiwidCI6IjY1OWNlMmI4LTA3MTQtNDE5OC04YzM4LWRjOWI2MGFhYmI1NyJ9) |
 
-> Observação: os dashboards foram publicados com dados anonimizados/adaptados para fins de portfólio. As bases originais e arquivos PBIX não são disponibilizados publicamente.
+> Observação: os dashboards foram publicados com dados fictícios para fins de portfólio. As bases e os arquivos PBIX não são disponibilizados publicamente.
 
 ---
 

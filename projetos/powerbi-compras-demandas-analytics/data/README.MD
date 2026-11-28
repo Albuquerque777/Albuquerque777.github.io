@@ -4,9 +4,7 @@
 
 Esta pasta foi criada para documentar a origem, estrutura e cuidados relacionados aos dados utilizados no projeto **Power BI - Compras, Demandas e Cobertura Cadastral**.
 
-Por questões de segurança, privacidade e confidencialidade, as bases originais utilizadas na construção dos dashboards **não estão disponíveis neste repositório**.
-
-O projeto foi publicado apenas com documentação, imagens e explicações das regras de negócio, utilizando dados anonimizados/adaptados para fins de portfólio.
+O projeto usa dados fictícios. As bases **não estão disponíveis neste repositório**; foram publicadas apenas documentação, imagens e explicações das regras de negócio.
 
 ---
 
@@ -70,18 +68,9 @@ O objetivo dessa base é identificar:
 
 ---
 
-## Observação sobre Privacidade
+## Observação sobre os Dados
 
-As bases originais não foram incluídas neste repositório porque podem conter informações sensíveis, como:
-
-- Identificadores internos
-- Valores comerciais
-- Informações de clientes
-- Nomes de responsáveis
-- Dados operacionais
-- Caminhos de arquivos ou conexões corporativas
-
-Para fins de portfólio, os dados foram tratados, anonimizados ou representados visualmente por meio dos dashboards e imagens do projeto.
+Os dados são fictícios e servem apenas para demonstração em portfólio.
 
 ---
 
@@ -96,7 +85,7 @@ Este repositório contém apenas:
 - Explicação dos indicadores
 - Links publicados dos relatórios, quando disponíveis
 
-Os arquivos `.pbix` e as bases originais não são disponibilizados publicamente.
+Os arquivos `.pbix` e as bases não são disponibilizados publicamente.
 
 ---
 
